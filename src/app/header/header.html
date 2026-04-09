@@ -1,0 +1,57 @@
+<header
+  class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/90 backdrop-blur-md text-white shadow-lg"
+>
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <div
+        class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 via-cyan-400 to-indigo-500 flex items-center justify-center shadow-md"
+      >
+        <span class="text-lg font-extrabold text-white">A</span>
+      </div>
+      <div>
+        <h1 class="text-xl font-bold tracking-wide leading-none">Ahsan Dev</h1>
+        <p class="text-xs text-slate-400 mt-1">Frontend Journey with Angular</p>
+      </div>
+    </div>
+
+    <!-- Menu -->
+    <nav class="hidden md:flex items-center gap-8">
+      <a routerLink="/" class="text-slate-300 hover:text-white transition relative group">
+        Home
+        <span
+          class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+        ></span>
+      </a>
+
+      <a routerLink="/about" class="text-slate-300 hover:text-white transition relative group">
+        About
+        <span
+          class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+        ></span>
+      </a>
+
+      <a routerLink="/project" class="text-slate-300 hover:text-white transition relative group">
+        Projects
+        <span
+          class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+        ></span>
+      </a>
+
+      <a routerLink="/contact" class="text-slate-300 hover:text-white transition relative group">
+        Contact
+        <span
+          class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+        ></span>
+      </a>
+    </nav>
+
+    <!-- Button -->
+    <button
+      class="hidden md:inline-flex bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 px-5 py-2.5 rounded-xl font-medium shadow-md hover:shadow-blue-500/25 transition duration-300"
+      (click)="contact()"
+    >
+      Hire Me
+    </button>
+  </div>
+</header>

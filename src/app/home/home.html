@@ -1,0 +1,44 @@
+<section class="min-h-screen bg-slate-950 text-white flex items-center">
+  <div class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-blue-400 font-medium mb-3">Welcome to my Angular journey</p>
+      <h1 class="text-5xl font-bold leading-tight mb-6">
+        Build Modern and Beautiful
+        <span class="text-blue-500">Angular Pages</span>
+      </h1>
+      <p class="text-slate-300 text-lg leading-8 mb-8">
+        Learn component structure, routing, event binding, services, and more by building real pages
+        step by step.
+      </p>
+      <div class="flex gap-4">
+        <a
+          routerLink="/project"
+          class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-medium transition"
+        >
+          View Projects
+        </a>
+        <a
+          routerLink="/about"
+          class="border border-slate-700 hover:border-slate-500 px-6 py-3 rounded-xl font-medium transition"
+        >
+          About Me
+        </a>
+      </div>
+    </div>
+
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 shadow-xl">
+      <h3 class="text-2xl font-semibold mb-4">Why Angular?</h3>
+      <ul class="space-y-4 text-slate-300">
+        <li>Structured architecture</li>
+        <li>Powerful routing system</li>
+        <li>Built-in forms and HTTP client</li>
+        <li>Great for large applications</li>
+      </ul>
+    </div>
+
+    <div *ngFor="let post of posts()" class="col-span-2 bg-slate-800 p-6 rounded-xl mt-6">
+      <h3 class="text-xl font-semibold mb-2">{{ post.title }}</h3>
+      <p class="text-slate-300">{{ post.body }}</p>
+    </div>
+  </div>
+</section>
