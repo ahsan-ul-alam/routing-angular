@@ -1,5 +1,10 @@
 # 🚀 Learn Angular (Modern UI + API Project)
 
+![Angular](https://img.shields.io/badge/Angular-21-red?logo=angular)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38B2AC?logo=tailwindcss)
+![Status](https://img.shields.io/badge/Status-Learning-orange)
+
 A modern Angular application built to learn and demonstrate core Angular fundamentals including routing, API integration, and component-based architecture.
 
 ---
@@ -94,12 +99,6 @@ The build files will be available in the `dist/` directory.
 
 **Ahsan Ul Alam**
 Full Stack Developer (Laravel | React | Next.js | Angular)
-
----
-
-## 📌 Note
-
-This project is built for learning and practice purposes, focusing on Angular fundamentals and modern frontend development.
 
 ---
 
