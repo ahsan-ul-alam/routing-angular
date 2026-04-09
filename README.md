@@ -71,7 +71,7 @@ http://localhost:4200/
 ## 🧠 What I Learned
 
 - Angular component structure
-- Data binding and directives (`*ngIf`, `*ngFor`)
+- Data binding and directives
 - Routing and navigation
 - Handling API data in Angular
 - Difference between React and Angular architecture
